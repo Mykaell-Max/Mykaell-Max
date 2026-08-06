@@ -31,7 +31,7 @@ Desktop application built to replace Astrometrica for citizen scientists in the 
 ---
 
 ### 🟠 [Catchess](https://catchess.org) · Open Source Chess Platform
-Free Brazilian-Portuguese chess analysis platform. Stockfish running via **WebAssembly** in-browser (no server round-trips), **Maia-3** neural engine integrated via **ONNX runtime** for human-like move prediction, and a move classification system with brilliant move detection grounded in Zaidi & Guerzhoy (2024).
+Free Brazilian-Portuguese chess analysis platform. Stockfish running via **WebAssembly** in-browser (no server round-trips) and **Maia-3** neural engine integrated via **ONNX runtime** for human-like move prediction.
 
 `Next.js` `TypeScript` `WebAssembly` `ONNX` `Stockfish`
 
