@@ -24,7 +24,7 @@ Analytics Engineer and Full-Stack Developer based in Uberlândia, Brazil. I buil
 ## Featured Projects
 
 ### 🪐 [AsteroidHunter](https://asteroidhunter.maxdev.tech) · Astrometry Desktop App
-Desktop application built to replace Astrometrica for citizen scientists in the IASC (International Asteroid Search Campaign), using Pan-STARRS imagery. Includes FITS image processing (ZScale, dead pixel handling, WCS refinement), multi-catalog overlays via TAPVizieR ADQL (Gaia DR3, Pan-STARRS DR2, USNO-B1.0), MPCORB asteroid catalog integration with Keplerian propagation, and MPC report generation. All five IASC practice packages achieved sub-0.1 arcsec RMS, beating Astrometrica's baseline.
+Desktop application built to replace Astrometrica for citizen scientists in the IASC (International Asteroid Search Campaign), using Pan-STARRS imagery. Includes FITS image processing, multi-catalog overlays via TAPVizieR, MPCORB asteroid catalog integration with Keplerian propagation, and MPC report generation.
  
 `Rust` `Tauri` `Astronomy` `FITS` `Orbital Mechanics`
  
