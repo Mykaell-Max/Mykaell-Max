@@ -79,13 +79,6 @@ Multi-tenant SaaS for automated WhatsApp customer support with configurable AI a
 
 ---
 
-### 🌌 [Preliminar Orbit Determination](https://github.com/Mykaell-Max/Preliminar-Orbit-Determination) · Orbital Mechanics
-Python module for calculating orbital elements of astronomical objects from astrometric observations. Developed during computational astronomy research at UFU.
-
-`Python` `Astronomy` `Orbital Mechanics`
-
----
-
 ## Tech Stack
 
 ### Languages
