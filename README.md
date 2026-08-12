@@ -4,17 +4,17 @@
 
 # Mykaell Max
 
-### Full-Stack Developer & Analytics Engineer
+### Software Developer | Scientific Computing & Data
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-maxdev.tech-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://maxdev.tech)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mykaell_Max-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mykaell-max-823b33273)
-[![PGP Key](https://img.shields.io/badge/PGP_Key-Security-374151?style=for-the-badge&logo=gnuprivacyguard&logoColor=white)](https://github.com/Mykaell-Max/pgp-public-key)
-
 </div>
 
 ---
 
-Analytics Engineer and Full-Stack Developer based in Uberlândia, Brazil. I build complete solutions: from data pipelines and modeling to dashboards and production web systems. Background in computational physics at UFU, with research spanning laser speckle TRNGs, chaotic dynamical systems, and computational astronomy.
+Software Developer based in Uberlândia, Brazil, working across scientific computing and applied data engineering. I build complete solutions, from research software and data pipelines to dashboards and production web systems, without handoffs between teams.
+
+Currently a student researcher at a CFD/HPC research lab (MFlab), contributing to scientific software and research computing. Background in computational physics, with research spanning laser speckle TRNGs, chaotic dynamical systems, and computational astronomy.
 
 - Open to fully remote roles (UTC-3, flexible for US/EU overlap)
 - Fluent in English
@@ -25,9 +25,9 @@ Analytics Engineer and Full-Stack Developer based in Uberlândia, Brazil. I buil
 
 ### 🪐 [AsteroidHunter](https://asteroidhunter.maxdev.tech) · Astrometry Desktop App
 Desktop application built to replace Astrometrica for citizen scientists in the IASC (International Asteroid Search Campaign), using Pan-STARRS imagery. Includes FITS image processing, multi-catalog overlays via TAPVizieR, MPCORB asteroid catalog integration with Keplerian propagation, and MPC report generation.
- 
+
 `Rust` `Tauri` `Astronomy` `FITS` `Orbital Mechanics`
- 
+
 ---
 
 ### 🟠 [Catchess](https://catchess.org) · Open Source Chess Platform
@@ -39,16 +39,16 @@ Free Brazilian-Portuguese chess analysis platform. Stockfish running via **WebAs
 
 ### ♟️ [Catchess Profile Analyzer](https://site.catchess.org/profile-analyzer) · Desktop App
 Desktop companion app for Catchess, built with Tauri. Tracks 28 performance metrics and includes an opponent prep mode powered by the Chess.com API.
- 
+
 `Rust` `Tauri` `TypeScript` `Chess.com API`
- 
+
 ---
 
 ### 📊 [Analytics Hub](https://analysishub.maxdev.tech) · Multi-analysis Dashboard Platform
 Collection of interactive data analyses built with a full end-to-end pipeline. Current analyses: B2B CRM Sales (Python → PostgreSQL → dbt → Next.js → D3.js), Chess Analytics (294k Lichess games processed from raw PGN), and a Movie Collaboration Graph, an interactive D3.js force-directed graph exploring actor/director collaborations from a cleaned TMDB + IMDb dataset.
- 
+
 `Python` `PostgreSQL` `dbt` `Next.js` `D3.js` `Supabase`
- 
+
 ---
 
 ### 🔭 [Gatonautas](https://github.com/Mykaell-Max/Gatonautas) · NASA Space Apps Challenge 2025
@@ -81,6 +81,13 @@ Multi-tenant SaaS for automated WhatsApp customer support with configurable AI a
 
 ## Tech Stack
 
+### Scientific Computing
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Fortran](https://img.shields.io/badge/Fortran-734F96?style=for-the-badge&logo=fortran&logoColor=white)
+![MPI](https://img.shields.io/badge/MPI-HPC-005571?style=for-the-badge)
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
+![Zig](https://img.shields.io/badge/Zig-F7A41D?style=for-the-badge&logo=zig&logoColor=white)
+
 ### Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -100,6 +107,11 @@ Multi-tenant SaaS for automated WhatsApp customer support with configurable AI a
 ![Lightkurve](https://img.shields.io/badge/Lightkurve-1A1A2E?style=for-the-badge&logo=nasa&logoColor=white)
 ![Astropy](https://img.shields.io/badge/Astropy-E05C27?style=for-the-badge&logo=python&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+
+### Machine Learning & AI
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![TPOT / AutoML](https://img.shields.io/badge/TPOT_%2F_AutoML-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 ### Frontend
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
@@ -128,7 +140,9 @@ Multi-tenant SaaS for automated WhatsApp customer support with configurable AI a
 ### Tools & DevOps
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
