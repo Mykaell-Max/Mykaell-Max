@@ -12,9 +12,9 @@
 
 ---
 
-Software Developer based in Uberlândia, Brazil, working across scientific computing and applied data engineering. I build complete solutions, from research software and data pipelines to dashboards and production web systems, without handoffs between teams.
+Software Engineer based in Uberlândia, Brazil, working across software development, scientific computing, and applied data engineering. I build end-to-end solutions, from scientific software and data pipelines to production web applications.
 
-Currently a student researcher at a CFD/HPC research lab (MFlab), contributing to scientific software and research computing. Background in computational physics, with research spanning laser speckle TRNGs, chaotic dynamical systems, and computational astronomy.
+Currently working as a Software Engineer at MFLab, a CFD/HPC research laboratory, contributing to software development, scientific computing, and high-performance computing infrastructure. Background in computational physics.
 
 - Open to fully remote roles (UTC-3, flexible for US/EU overlap)
 - Fluent in English
@@ -30,10 +30,31 @@ Desktop application built to replace Astrometrica for citizen scientists in the 
 
 ---
 
+### ♟️ [GM Krikor](https://gmkrikor.com.br) · Chess Grandmaster Platform
+Professional platform for one of Brazil's best chess players. Course presentation, dynamic backend, Power BI analytics dashboard integrating Hotmart, YouTube, Instagram, Google Analytics, and website lead capture for data-driven marketing decisions.
+
+`React` `TypeScript` `PHP` `SQL` `Power BI` `DAX` `Power Query`
+
+---
+
 ### 🟠 [Catchess](https://catchess.org) · Open Source Chess Platform
 Free Brazilian-Portuguese chess analysis platform. Stockfish running via **WebAssembly** in-browser (no server round-trips) and **Maia-3** neural engine integrated via **ONNX runtime** for human-like move prediction.
 
 `Next.js` `TypeScript` `WebAssembly` `ONNX` `Stockfish`
+
+---
+
+### ☕ [SkyBrew](https://skybrew-six.vercel.app/) · Astronomical Data Exploration Platform
+Web-based scientific exploration tool developed for the 2026 NASA Space Apps Challenge using SPHEREx infrared imagery. Features multi-epoch image comparison, wavelength filtering, spectral visualization, reference catalog inspection, and candidate identification of moving or variable astronomical objects.
+
+`Rust` `React` `TypeScript` `Vite` `Tailwind CSS` `Computational Astronomy` `SPHEREx` 
+
+---
+
+### 🔭 [Gatonautas](https://github.com/Mykaell-Max/Gatonautas) · NASA Space Apps Challenge 2025
+Team submission for exoplanet detection using stellar light curve data. I served as **data pipeline lead**: built and orchestrated the full ingestion, preprocessing, feature extraction, and classification pipeline for photometric time-series data.
+
+`Python` `Lightkurve` `Astropy` `Pandas` `NumPy`
 
 ---
 
@@ -48,20 +69,6 @@ Desktop companion app for Catchess, built with Tauri. Tracks 28 performance metr
 Collection of interactive data analyses built with a full end-to-end pipeline. Current analyses: B2B CRM Sales (Python → PostgreSQL → dbt → Next.js → D3.js), Chess Analytics (294k Lichess games processed from raw PGN), and a Movie Collaboration Graph, an interactive D3.js force-directed graph exploring actor/director collaborations from a cleaned TMDB + IMDb dataset.
 
 `Python` `PostgreSQL` `dbt` `Next.js` `D3.js` `Supabase`
-
----
-
-### 🔭 [Gatonautas](https://github.com/Mykaell-Max/Gatonautas) · NASA Space Apps Challenge 2025
-Team submission for exoplanet detection using stellar light curve data. I served as **data pipeline lead**: built and orchestrated the full ingestion, preprocessing, feature extraction, and classification pipeline for photometric time-series data.
-
-`Python` `Lightkurve` `Astropy` `Pandas` `NumPy`
-
----
-
-### ♟️ [GM Krikor](https://gmkrikor.com.br) · Chess Grandmaster Platform
-Professional platform for one of Brazil's best chess players. Course presentation, dynamic backend, Power BI analytics dashboard integrating Hotmart, YouTube, Instagram, Google Analytics, and website lead capture for data-driven marketing decisions.
-
-`React` `TypeScript` `PHP` `SQL` `Power BI` `DAX` `Power Query`
 
 ---
 
