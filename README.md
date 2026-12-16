@@ -4,7 +4,7 @@
 
 # Mykaell Max
 
-### Software Developer | Scientific Computing & Data
+### Software Engineer @ MFLab | Scientific Computing, HPC & Full-Stack Development 
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-maxdev.tech-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://maxdev.tech)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mykaell_Max-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mykaell-max-823b33273)
